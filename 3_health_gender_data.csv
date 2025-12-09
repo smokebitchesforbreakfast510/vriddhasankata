@@ -1,0 +1,26 @@
+Health Indicator,Value,Unit,Source,Category,Indicator,Critical_Notes
+Elderly with Multi-Morbidity (2+ chronic conditions),80-90,%,Various health surveys,Health Indicators,,
+Hypertension Prevalence,50,%,NFHS-5/LASI,Health Indicators,,
+Diabetes Prevalence,43,%,NFHS-5/LASI,Health Indicators,,
+Arthritis Prevalence (varies by state),30-50,%,State health data,Health Indicators,,
+Depression Symptoms,30,%,LASI/mental health studies,Health Indicators,,
+Major Depression Disorder,8,%,LASI/clinical assessment,Health Indicators,,
+Geriatricians in India,270,Number in India,Ministry of Health data,Health Indicators,,
+Population per Geriatrician,515000,Population per person,Calculated from population,Health Indicators,,
+Elderly Reached by PMJAY (Ayushman Bharat),25,% of seniors,PMJAY expansion 2024,Health Indicators,,
+Out-of-Pocket Health Spending (% of consumption),13,%,LASI/health expenditure study,Health Indicators,,
+OOP Spending (Elderly vs Non-elderly ratio),2.6x higher,Ratio,Comparative analysis,Health Indicators,,
+Catastrophic Health Expenditure Rate,15-25,%,Estimated from OOP data,Health Indicators,,
+,10.09,Crore,,Gender Disparity,Elderly Women Population (projected 2031),More elderly women than men
+,9.29,Crore,,Gender Disparity,Elderly Men Population (projected 2031),Men live longer with family support
+,1086,Ratio,,Gender Disparity,Sex Ratio Among Elderly (women per 1000 men),High female longevity
+,18.7,%,,Gender Disparity,Elderly Women Living Alone,3.7x higher than men
+,5.1,%,,Gender Disparity,Elderly Men Living Alone,Family support structures intact
+,Majority (~55-60%),% of elderly women,,Gender Disparity,Widows Among Elderly Women,Extreme vulnerability; asset-less
+,71,% of abuse victims,,Gender Disparity,Women Experiencing Elder Abuse,Disproportionate victimization
+,29,% of abuse victims,,Gender Disparity,Men Experiencing Elder Abuse,Lower reporting; less vulnerable
+,Higher proportion,Comparative,,Gender Disparity,Women in Poverty (elderly),Widowhood + limited asset ownership
+,27-40,%,,Gender Disparity,Female Workforce Participation (urban),Increasing but still low
+,7.07,hours/day,,Gender Disparity,"Women Care Work Hours (daily, with elderly/children care)",Increased during transitions (COVID-era proxy)
+,2.13,hours/day,,Gender Disparity,"Women Rest Time (daily, with care responsibilities)",Compressed from 2.84 hours (data point)
+,62.3,%,,Gender Disparity,Women Reporting Increased Care Burden,Care burden not voluntary; structural

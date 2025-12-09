@@ -1,0 +1,11 @@
+Care Work Dimension,Value,Unit,Data_Source,Policy_Relevance
+Women Increased Care Work Burden (pandemic-era),62.3,% of women,COVID-era study (proxy for structural trend),Structural not temporary; family collapse mechanism
+Women Daily Care Work Hours (with responsibilities),7.07,hours/day,With care responsibilities,Unsustainable for long-term health
+Women Daily Rest Time (with responsibilities),2.13,hours/day,Compressed time for self-care/sleep,Below recommended minimum sleep
+Women Care Work Hours (pre-pandemic baseline),5.84,hours/day (baseline),Without major care responsibilities,Reference point for comparison
+Women Rest Time (pre-pandemic baseline),2.84,hours/day (baseline),Without major care responsibilities,Reference point for comparison
+Hours Lost Per Day (rest time compression),0.71,hours/day lost,Calculation: 2.84-2.13,Significant sleep/rest loss daily
+Odds Ratio (Women with elderly/child care),3.92,Fold increase risk,Having elderly or child care vs none,Care work dramatically increases vulnerability
+Women Workforce Exit (due to care),Significant (varies),% of women,Various studies; structural transition,Reducing household income; deepening poverty
+Wage Penalty (women with care responsibilities),Moderate-High,Percentage points,Labor economics research,Long-term earnings impact
+Dual Burden Intensity (unpaid + paid work),Increasing,Scale,Time-use and psychological studies,Cannot work + care full-time sustainably

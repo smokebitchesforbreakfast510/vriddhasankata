@@ -1,0 +1,26 @@
+Dimension,Year,Value,Unit,Notes,Category,Family Type,Percentage,Regional_Notes,Living Situation,Data_Source
+Elderly Population (60+),2011,104.7,Million,Census data,Elderly Population,,,,,
+Elderly Population (60+),2021,139.0,Million,Census/estimates,Elderly Population,,,,,
+Elderly Population (60+),2025,145.0,Million,Estimated current,Elderly Population,,,,,
+Elderly Population Projection,2031,194.0,Million,Projected,Elderly Population,,,,,
+Elderly Population Projection,2050,347.0,Million,Projected,Elderly Population,,,,,
+Percentage of Total Population,2011,8.6,%,Of total population,Elderly Population,,,,,
+Percentage of Total Population,2025,10.3,%,Of total population,Elderly Population,,,,,
+Percentage of Total Population,2050,20.0,%,Of total population,Elderly Population,,,,,
+Decadal Growth Rate (Elderly),2001-2011,41.0,%,Growth vs general pop 17.6%,Elderly Population,,,,,
+Total Population Growth Rate,2001-2011,17.6,%,Reference comparison,Elderly Population,,,,,
+,2001,,% of households,,Family Structure,Joint/Extended Families,20.0,Pan-India,,
+,2001,,% of households,,Family Structure,Nuclear Families,N/A,Pan-India,,
+,2011,,% of households,,Family Structure,Joint Families,16.1,Pan-India (declined from 20%),,
+,2024,,% of elderly population,,Family Structure,Single-Person Households,14.3,Urban areas: 15%; Rural: 13.4%,,
+,2025,,% of households,,Family Structure,Elderly-Only Households,7.5,Mix of elderly living alone or with spouse only,,
+,,,,Nationally averaged; higher in urban,Living Arrangements,,5.7,,Living Completely Alone,LASI/Census
+,,,,Men have stronger family support networks,Living Arrangements,,5.1,,Living Completely Alone (Men),LASI
+,,,,Widowhood + social marginalization,Living Arrangements,,18.7,,Living Completely Alone (Women),LASI (critical gender disparity)
+,,,,Subset of elderly-only,Living Arrangements,,N/A,,Elderly-Only Households (Couple),Estimate from living patterns
+,,,,Still majority but transitioning,Living Arrangements,,N/A,,With Adult Children (Primary),LASI (majority but declining)
+,,,,Significant shift upward,Living Arrangements,,14.3,,Solo Aging Trend (2024),Agewell Foundation 2024
+,,,,Urban migration effects,Living Arrangements,,15,,Solo Aging Urban,Agewell 2024
+,,,,Rural migration effects,Living Arrangements,,13.4,,Solo Aging Rural,Agewell 2024
+,,,,"Long-term isolation, not temporary",Living Arrangements,,41.9,,Living Alone 5+ Years,Agewell 2024 (duration of isolation)
+,,,,Structural shift underway,Living Arrangements,,N/A,,Recently Separated from Joint Family,NDTV study 2024

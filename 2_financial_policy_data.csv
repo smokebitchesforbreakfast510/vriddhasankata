@@ -1,0 +1,20 @@
+Financial Indicator,Value,Unit,Source,Category,Scheme,Coverage_Percentage,Key_Problem,Impact
+Financially Dependent Elderly,70.0,%,New Indian Express 2025,Financial Indicators,,,,
+Elderly Receiving Any Pension,29.0,%,LASI data,Financial Indicators,,,,
+Elderly Without Pension Coverage,78.0,%,LASI data,Financial Indicators,,,,
+IGNOAPS Monthly Amount (60-79 years),200.0,Rs/month,Government scheme (base),Financial Indicators,,,,
+IGNOAPS Monthly Amount (80+ years),500.0,Rs/month,Government scheme (base),Financial Indicators,,,,
+IGNOAPS Monthly Amount (Current),-300.0,Rs/month (varies by state),Varies by state; no indexation,Financial Indicators,,,,
+Estimated Annual Pension (with IGNOAPS),-3600.0,Rs/year,Calculated 12x monthly,Financial Indicators,,,,
+Poverty Line Annual Income (2025 estimate),-10000.0,Rs/year (estimated),Below-poverty-line calculation,Financial Indicators,,,,
+IGNOAPS as % of Poverty Line,-14.0,%,Inadequacy ratio,Financial Indicators,,,,
+Working Age Population %,67.0,%,Current demographic profile,Financial Indicators,,,,
+Working Age Population Peak,68.9,%,Projected peak before decline,Financial Indicators,,,,
+Post-Peak Decline Begins,2031.0,Year,When demographic reversal begins,Financial Indicators,,,,
+,,% of elderly,,Pension Schemes,IGNOAPS (Central),22.0,BPL targeting excludes many poor,Regressive targeting; misses poor without formal registration
+,,% of elderly,,Pension Schemes,IGNOAPS (With State Top-ups),-10.0,Varies by state (huge inequality),Punjab Rs. 1000 vs Bihar Rs. 200
+,,% of elderly,,Pension Schemes,All Pension Schemes Combined,29.0,Most elderly reach 70+ without pension,"Fragmented, inadequate"
+,,% of eligible poor,,Pension Schemes,BPL Population Reached by IGNOAPS,32.0,Only ~1/3 of poorest reached,Some poorest left out
+,,% of eligible poor,,Pension Schemes,Eligible BPL Excluded from IGNOAPS,68.0,CRITICAL: Targeting failure,Bureaucratic failure
+,,% of population aware,,Pension Schemes,Implementation Awareness Rate,50.0,High unawareness,Self-selection bias in who applies
+,,% report document problems,,Pension Schemes,Documentation Barrier Rate,24.0,Documentary requirements filter applicants,Educated elderly more successful
